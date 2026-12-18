@@ -166,6 +166,6 @@ Die Anmeldung ist noch bis Mitte Januar möglich. Das vollständige Programm und
 
 Eure Rückmeldungen aus der Community-Umfrage sind bereits in die Entwicklung von OSIRIS 3.0 eingeflossen. Die Geschenkbox ist bei der Gewinnerin angekommen – vielen Dank an alle, die mitgemacht haben! Die [Umfrage bleibt weiterhin offen](https://forms.cloud.microsoft/e/15Thq73N1G), auch wenn die Verlosung abgeschlossen ist.
 
-Im Blog findet ihr außerdem Beiträge zu Open Science und der Barcelona Declaration. Und falls eure Einrichtung OSIRIS einsetzt, aber noch nicht in der [Liste aktiver Installationen](https://wiki.osiris-app.de/topics/implementations/) im Wiki steht, gebt uns gerne Bescheid. Wir kennen nicht alle Installationen und freuen uns, wenn wir die Übersicht gemeinsam vervollständigen können.
+Im Blog findet ihr außerdem einen Beitrag zu [Open Science und der Barcelona Declaration](/blog/26-11-21-barcelona-declaration-praxis/). Und falls eure Einrichtung OSIRIS einsetzt, aber noch nicht in der [Liste aktiver Installationen](https://wiki.osiris-app.de/topics/implementations/) im Wiki steht, gebt uns gerne Bescheid. Wir kennen nicht alle Installationen und freuen uns, wenn wir die Übersicht gemeinsam vervollständigen können.
 
 Vielen Dank für eure Fragen, eure Ideen und eure Unterstützung in diesem Jahr. Ich freue mich darauf, euch bei den Community Days wiederzusehen. Bis dahin wünschen wir euch schöne Feiertage und einen guten Start ins neue Jahr!
